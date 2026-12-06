@@ -1,0 +1,6 @@
+{
+  "name": "Periodic Table Mastery",
+  "description": "Complete offline-first periodic table learning, memorization quiz, and exam mastery platform for Class 9-12, Boards, NEET, JEE Main, and JEE Advanced.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
